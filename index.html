@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAI.DEV — Software & AI/ML Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- TOP NAVBAR -->
+  <header class="navbar" id="navbar">
+    <a href="#" class="nav-brand">&lt;/&gt; SAI.DEV</a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+      <a href="#about" class="nav-link">ABOUT</a>
+      <a href="#dsa" class="nav-link">DSA</a>
+      <a href="#skills" class="nav-link">SKILLS</a>
+      <a href="#projects" class="nav-link">PROJECTS</a>
+      <a href="#experience" class="nav-link">EXPERIENCE</a>
+      <a href="#certifications" class="nav-link">CERTIFICATIONS</a>
+      <a href="#achievements" class="nav-link">ACHIEVEMENTS</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="mailto:saipraveenabburi7@gmail.com" class="nav-cta">CONTACT ME -&gt;</a>
+      <button
+        class="hamburger-btn"
+        id="hamburgerBtn"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobileMenu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="#about" class="mobile-link">ABOUT</a>
+    <a href="#dsa" class="mobile-link">DSA</a>
+    <a href="#skills" class="mobile-link">SKILLS</a>
+    <a href="#projects" class="mobile-link">PROJECTS</a>
+    <a href="#experience" class="mobile-link">EXPERIENCE</a>
+    <a href="#certifications" class="mobile-link">CERTIFICATIONS</a>
+    <a href="#achievements" class="mobile-link">ACHIEVEMENTS</a>
+    <a href="mailto:saipraveenabburi7@gmail.com" class="mobile-cta">CONTACT ME -&gt;</a>
+  </div>
+
+  <!-- HERO SPLIT SECTION -->
+  <main>
+    <section class="hero-section">
+      <!-- LEFT COLUMN: GRAPH-PAPER GRID -->
+      <div class="hero-left">
+        <div class="hero-status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>OPEN FOR FULL-TIME / INTERNSHIP ROLES</span>
+        </div>
+        <div class="hero-badge">HEY, I'M SAI PRAVEEN 👋</div>
+
+        <h1 class="hero-title">SOFTWARE &amp; AI/ML DEVELOPER</h1>
+
+        <p class="hero-bio">
+          Computer Science student (B.Tech CSE - AI &amp; ML, 9.24 CGPA) building
+          scalable REST APIs, role-based workflow systems, and full-stack web apps.
+          LeetCode Knight (1995 rating, 1400+ DSA problems solved).
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#projects" class="btn btn-lime">VIEW MY WORK ↗</a>
+          <a href="#resume" class="btn btn-white" id="resumeBtn">DOWNLOAD RESUME ↓</a>
+        </div>
+
+        <div class="social-row" aria-label="Social Links">
+          <a
+            href="https://github.com/saii-Abburi"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-btn"
+            aria-label="GitHub Profile"
+            title="GitHub"
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/abburi-sai-praveen-4b9975297/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-btn"
+            aria-label="LinkedIn Profile"
+            title="LinkedIn"
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+            </svg>
+          </a>
+
+          <a
+            href="https://leetcode.com/u/Saiabburi7/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-btn"
+            aria-label="LeetCode Profile"
+            title="LeetCode"
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/>
+            </svg>
+          </a>
+
+          <a
+            href="https://www.geeksforgeeks.org/profile/saipraveenabburi"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-btn"
+            aria-label="GeeksforGeeks Profile"
+            title="GeeksforGeeks"
+          >
+            <span style="font-weight:800;font-size:0.78rem;letter-spacing:-0.04em;">GFG</span>
+          </a>
+
+          <a
+            href="mailto:saipraveenabburi7@gmail.com"
+            class="social-btn"
+            aria-label="Email saipraveenabburi7@gmail.com"
+            title="saipraveenabburi7@gmail.com"
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" />
+              <path d="M2 6l10 7 10-7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN: HOT PINK -->
+      <div class="hero-right">
+        <div class="avatar-stage">
+          <!-- Offset Electric Lime backing box -->
+          <div class="avatar-backdrop" aria-hidden="true"></div>
+
+          <!-- Framed developer avatar/photo card -->
+          <div class="avatar-card">
+            <div class="avatar-card-header">
+              <span class="avatar-dot"></span>
+              <span class="avatar-dot"></span>
+              <span class="avatar-dot"></span>
+              <span class="avatar-filename">sai_praveen.png</span>
+            </div>
+            <div class="avatar-visual">
+              <svg viewBox="0 0 240 240" class="avatar-svg" role="img" aria-label="Developer Avatar Illustration">
+                <rect width="240" height="240" fill="#FAFAFA" />
+                <!-- Subtle grid -->
+                <path d="M0 40 H240 M0 80 H240 M0 120 H240 M0 160 H240 M0 200 H240 M40 0 V240 M80 0 V240 M120 0 V240 M160 0 V240 M200 0 V240" stroke="#E5E5E5" stroke-width="1.5" />
+                <!-- Shoulders / Hoodie -->
+                <path d="M46 240 C46 184 82 164 120 164 C158 164 194 184 194 240 Z" fill="#6C47FF" stroke="#111111" stroke-width="4" />
+                <!-- Neck -->
+                <rect x="104" y="138" width="32" height="32" fill="#F4C7A1" stroke="#111111" stroke-width="4" />
+                <!-- Head -->
+                <rect x="74" y="58" width="92" height="90" rx="18" fill="#F4C7A1" stroke="#111111" stroke-width="4" />
+                <!-- Hair -->
+                <path d="M72 90 C70 50 100 36 126 40 C158 44 170 64 168 92 C160 72 142 66 120 68 C98 70 82 76 72 90 Z" fill="#111111" stroke="#111111" stroke-width="3" />
+                <!-- Glasses -->
+                <rect x="84" y="92" width="30" height="22" rx="4" fill="#FFFFFF" stroke="#111111" stroke-width="3.5" />
+                <rect x="126" y="92" width="30" height="22" rx="4" fill="#FFFFFF" stroke="#111111" stroke-width="3.5" />
+                <line x1="114" y1="102" x2="126" y2="102" stroke="#111111" stroke-width="3.5" />
+                <!-- Eyes -->
+                <circle cx="99" cy="103" r="4" fill="#111111" />
+                <circle cx="141" cy="103" r="4" fill="#111111" />
+                <!-- Smile -->
+                <path d="M106 126 Q120 136 134 126" fill="none" stroke="#111111" stroke-width="3.5" stroke-linecap="round" />
+                <!-- Terminal badge on hoodie -->
+                <rect x="96" y="192" width="48" height="26" fill="#B8F228" stroke="#111111" stroke-width="3" />
+                <text x="120" y="210" text-anchor="middle" font-family="Space Mono, monospace" font-weight="700" font-size="13" fill="#111111">&lt;/&gt;</text>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Overlapping Vibrant Purple floating code card -->
+          <div class="code-card">
+            <div class="code-card-bar">
+              <span>developer.js</span>
+              <span class="code-pill">LIVE</span>
+            </div>
+            <pre class="code-block"><code><span class="kw">const</span> developer = {
+  name: <span class="str">'Abburi Sai Praveen'</span>,
+  stack: [<span class="str">'Java'</span>, <span class="str">'React'</span>, <span class="str">'Node.js'</span>, <span class="str">'AWS'</span>],
+  leetcode: <span class="str">'Knight (1995)'</span>,
+  passion: <span class="str">'Scalable Systems &amp; AI'</span>
+};</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT ME // ENGINEERING MINDSET BENTO SECTION -->
+    <section class="about-section" id="about">
+      <div class="section-banner">
+        <h2 class="section-heading">ABOUT ME // ENGINEERING MINDSET</h2>
+      </div>
+      <div class="about-bento">
+        <div class="about-card about-card--grid">
+          <div class="about-kicker">WHO I AM</div>
+          <p class="about-text">
+            I'm <strong>Abburi Sai Praveen</strong>, a B.Tech CSE (AI &amp; ML) student at R.V.R. &amp; J.C. College of Engineering (<strong>9.24 CGPA</strong>) passionate about taking software systems from architecture to production.
+          </p>
+          <p class="about-text">
+            Through Agile internships at <strong>CaterworldAI</strong> and <strong>SUN NGO</strong>, I've built role-based workflow engines, staged-payment pipelines, and high-traffic React outreach platforms.
+          </p>
+        </div>
+
+        <div class="about-card about-card--purple">
+          <div class="about-pillars">
+            <div class="pillar-box">
+              <div class="pillar-title">01 // SYSTEM ARCHITECTURE</div>
+              <p class="pillar-desc">REST APIs, RBAC middleware, and state-driven workflows.</p>
+            </div>
+            <div class="pillar-box">
+              <div class="pillar-title">02 // ALGORITHMIC RIGOR</div>
+              <p class="pillar-desc">1400+ DSA problems solved with a 1995 LeetCode Knight rating.</p>
+            </div>
+            <div class="pillar-box">
+              <div class="pillar-title">03 // PRODUCTION DELIVERY</div>
+              <p class="pillar-desc">Agile sprints, performance optimization (-35% load time), and cloud foundations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROBLEM SOLVING & DSA ANALYTICS SECTION -->
+    <section class="dsa-section" id="dsa">
+      <div class="dsa-header">
+        <h2 class="section-heading">PROBLEM SOLVING &amp; DSA</h2>
+        <div class="dsa-actions">
+          <a href="https://leetcode.com/u/Saiabburi7/" target="_blank" rel="noopener noreferrer" class="btn btn-white btn-sm" aria-label="Open LeetCode Profile">LEETCODE PROFILE ↗</a>
+          <a href="https://www.geeksforgeeks.org/profile/saipraveenabburi" target="_blank" rel="noopener noreferrer" class="btn btn-white btn-sm" aria-label="Open GeeksforGeeks Profile">GFG PROFILE ↗</a>
+        </div>
+      </div>
+
+      <div class="dsa-grid">
+        <div class="dsa-card">
+          <div class="dsa-number" data-target="1400" data-suffix="+">1400+</div>
+          <div class="dsa-label">Total DSA Problems Solved (LeetCode &amp; GeeksforGeeks)</div>
+        </div>
+        <div class="dsa-card">
+          <div class="dsa-number" data-target="1995" data-suffix="">1995</div>
+          <div class="dsa-label"><span class="knight-badge">KNIGHT</span> Peak LeetCode Rating + 2× Top-1000 Finishes</div>
+        </div>
+        <div class="dsa-card">
+          <div class="dsa-number" data-target="1000" data-suffix="+">1000+</div>
+          <div class="dsa-label">LeetCode Problems Solved</div>
+        </div>
+        <div class="dsa-card">
+          <div class="dsa-number" data-target="1450" data-suffix="">1450</div>
+          <div class="dsa-label">Max CodeChef Rating</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS MARQUEE / GRID BAR -->
+    <section class="skills-bar" id="skills" aria-label="Technical Skills">
+      <div class="skills-label">
+        <span>SKILLS -&gt;</span>
+      </div>
+
+      <div class="skills-strip" id="skillsStrip">
+        <div class="skill-tile"><span class="skill-icon">☕</span><span>Java</span></div>
+        <div class="skill-tile"><span class="skill-icon">🐍</span><span>Python</span></div>
+        <div class="skill-tile"><span class="skill-icon">⚙️</span><span>C</span></div>
+        <div class="skill-tile"><span class="skill-icon">JS</span><span>JavaScript</span></div>
+        <div class="skill-tile"><span class="skill-icon">🗄️</span><span>SQL</span></div>
+        <div class="skill-tile"><span class="skill-icon">⚛️</span><span>React.js</span></div>
+        <div class="skill-tile"><span class="skill-icon">🟢</span><span>Node.js</span></div>
+        <div class="skill-tile"><span class="skill-icon">🚂</span><span>Express.js</span></div>
+        <div class="skill-tile"><span class="skill-icon">💨</span><span>Tailwind CSS</span></div>
+        <div class="skill-tile"><span class="skill-icon">🍃</span><span>MongoDB</span></div>
+        <div class="skill-tile"><span class="skill-icon">🐬</span><span>MySQL</span></div>
+        <div class="skill-tile"><span class="skill-icon">🔥</span><span>Firebase</span></div>
+        <div class="skill-tile"><span class="skill-icon">☁️</span><span>AWS (EC2, S3, DynamoDB, IAM)</span></div>
+        <div class="skill-tile"><span class="skill-icon">🔀</span><span>Git</span></div>
+      </div>
+    </section>
+
+    <!-- CATEGORIZED TECH STACK MATRIX -->
+    <section class="tech-matrix-section" id="skills-matrix" aria-label="Categorized Tech Stack">
+      <div class="tech-matrix-grid">
+        <div class="matrix-card">
+          <div class="matrix-title">LANGUAGES</div>
+          <div class="matrix-tags">
+            <span class="tech-tag">Java</span>
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">C</span>
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">SQL</span>
+          </div>
+        </div>
+        <div class="matrix-card">
+          <div class="matrix-title">FRONTEND &amp; WEB</div>
+          <div class="matrix-tags">
+            <span class="tech-tag">React.js</span>
+            <span class="tech-tag">HTML5</span>
+            <span class="tech-tag">CSS3</span>
+            <span class="tech-tag">Tailwind CSS</span>
+          </div>
+        </div>
+        <div class="matrix-card">
+          <div class="matrix-title">BACKEND &amp; SECURITY</div>
+          <div class="matrix-tags">
+            <span class="tech-tag">Node.js</span>
+            <span class="tech-tag">Express.js</span>
+            <span class="tech-tag">REST APIs</span>
+            <span class="tech-tag">Web Services</span>
+            <span class="tech-tag">Role-Based Access Control (RBAC)</span>
+          </div>
+        </div>
+        <div class="matrix-card">
+          <div class="matrix-title">DATABASES &amp; CLOUD</div>
+          <div class="matrix-tags">
+            <span class="tech-tag">MongoDB</span>
+            <span class="tech-tag">MySQL</span>
+            <span class="tech-tag">Firebase</span>
+            <span class="tech-tag">AWS (EC2, S3, DynamoDB, IAM)</span>
+          </div>
+        </div>
+        <div class="matrix-card">
+          <div class="matrix-title">CORE CS &amp; TOOLS</div>
+          <div class="matrix-tags">
+            <span class="tech-tag">DSA</span>
+            <span class="tech-tag">OOP</span>
+            <span class="tech-tag">DBMS</span>
+            <span class="tech-tag">Operating Systems</span>
+            <span class="tech-tag">Computer Networks</span>
+            <span class="tech-tag">Git</span>
+            <span class="tech-tag">GitHub</span>
+            <span class="tech-tag">Postman</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PHASE 2: FEATURED PROJECTS (65%) & CERTIFICATIONS (35%) -->
+    <section class="projects-certs-split">
+      <!-- LEFT 65%: FEATURED PROJECTS -->
+      <div class="projects-panel" id="projects">
+        <div class="projects-header">
+          <div class="projects-title-group">
+            <h2 class="section-heading">FEATURED PROJECTS</h2>
+            <a href="https://github.com/saii-Abburi?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-white btn-sm" aria-label="View all GitHub repositories">VIEW ALL PROJECTS -&gt;</a>
+          </div>
+          <div class="carousel-controls">
+            <div class="carousel-dots" id="carouselDots" aria-label="Project pagination">
+              <button class="dot is-active" data-index="0" aria-label="Show HospitalFlow"></button>
+              <button class="dot" data-index="1" aria-label="Show QuickKart"></button>
+              <button class="dot" data-index="2" aria-label="Show EGuide"></button>
+            </div>
+            <div class="carousel-arrows">
+              <button class="arrow-btn" id="prevProjectBtn" aria-label="Previous project">&lt;</button>
+              <button class="arrow-btn" id="nextProjectBtn" aria-label="Next project">&gt;</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-viewport">
+          <article class="project-card" id="projectCard">
+            <div class="project-preview" id="projectPreview">
+              <span class="project-badge" id="projectBadge">01 / 03</span>
+              <div class="project-preview-title" id="projectPreviewTitle">HOSPITALFLOW</div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title" id="projectTitle">HospitalFlow</h3>
+              <p class="project-desc" id="projectDesc">
+                AI-powered hospital workflow platform with REST APIs, analytics, and route-level RBAC for admins, doctors, and staff—cutting manual inter-department coordination by 70%.
+              </p>
+              <div class="project-tags" id="projectTags">
+                <span class="tech-tag">React.js</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Express.js</span>
+                <span class="tech-tag">MongoDB</span>
+                <span class="tech-tag">Firebase</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/saii-Abburi/Inter-department-automation" target="_blank" rel="noopener noreferrer" class="btn btn-lime btn-sm" id="projectGithub" aria-label="View HospitalFlow on GitHub">GITHUB ↗</a>
+                <a href="https://hospital-automation-git-master-saiabburis-projects.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-white btn-sm" id="projectDemo" aria-label="Open HospitalFlow Live Demo">LIVE DEMO ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- DEPLOYED & LIVE QUICK-LAUNCH STRIP -->
+        <div class="live-deployments-bar">
+          <span class="live-label">LIVE DEPLOYMENTS -&gt;</span>
+          <div class="live-pills">
+            <a href="https://hospital-automation-git-master-saiabburis-projects.vercel.app/" target="_blank" rel="noopener noreferrer" class="live-pill">HospitalFlow ↗</a>
+            <a href="https://quick-kart-phi.vercel.app/" target="_blank" rel="noopener noreferrer" class="live-pill">QuickKart ↗</a>
+            <a href="https://e-guide-4e170.web.app/" target="_blank" rel="noopener noreferrer" class="live-pill">EGuide ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT 35%: CERTIFICATIONS & EDUCATION -->
+      <aside class="certs-panel" id="certifications">
+        <h2 class="section-heading">CERTIFICATIONS &amp; EDU</h2>
+        <div class="certs-stack">
+          <button type="button" class="cert-card cert-card--white cert-clickable" data-verify="aws" aria-label="Inspect AWS Academy Graduate Cloud Foundations">
+            <div class="cert-tag">CLOUD • CLICK TO VERIFY</div>
+            <h3 class="cert-title">AWS Academy Graduate — Cloud Foundations</h3>
+            <p class="cert-meta">EC2, S3, DynamoDB, IAM &amp; AWS Architecture — Credly Verified</p>
+          </button>
+
+          <button type="button" class="cert-card cert-card--gray cert-clickable" data-verify="btech" aria-label="Inspect B.Tech CSE AI & ML">
+            <div class="cert-tag">DEGREE • DETAILS</div>
+            <h3 class="cert-title">B.Tech CSE (AI &amp; ML)</h3>
+            <p class="cert-meta">R.V.R. &amp; J.C. College of Engineering, Guntur (2023–2027 | CGPA: 9.24/10)</p>
+          </button>
+
+          <button type="button" class="cert-card cert-card--white cert-clickable" data-verify="mpc" aria-label="Inspect Intermediate MPC">
+            <div class="cert-tag">HIGH SCHOOL • DETAILS</div>
+            <h3 class="cert-title">Intermediate (MPC)</h3>
+            <p class="cert-meta">Vagdevi Junior College (2021–2023 | 981/1000)</p>
+          </button>
+        </div>
+      </aside>
+    </section>
+
+    <!-- EXPERIENCE & LEADERSHIP BENTO GRID -->
+    <section class="experience-section" id="experience">
+      <div class="section-banner">
+        <h2 class="section-heading">EXPERIENCE &amp; LEADERSHIP</h2>
+      </div>
+
+      <div class="bento-grid">
+        <article class="bento-card">
+          <div class="bento-meta">
+            <span class="bento-role-badge">INTERNSHIP</span>
+            <span class="bento-date">Aug 2026 – Present</span>
+          </div>
+          <h3 class="bento-title">Full Stack Developer Intern @ CaterworldAI</h3>
+          <p class="bento-desc">
+            Built a role-based product tour system and implemented a staged-payment workflow (<code>commitment -&gt; advance -&gt; final</code>) with state-based transitions in Agile sprints.
+          </p>
+        </article>
+
+        <article class="bento-card">
+          <div class="bento-meta">
+            <span class="bento-role-badge">INTERNSHIP</span>
+            <span class="bento-date">Apr 2025 – Jul 2025</span>
+          </div>
+          <h3 class="bento-title">Frontend Intern @ Student Union For Nation (SUN NGO), Guntur</h3>
+          <p class="bento-desc">
+            Built a responsive React outreach site driving 100K+ donations; optimized rendering/assets to cut page load times by 35%.
+          </p>
+        </article>
+      </div>
+
+      <!-- ACHIEVEMENTS & LEADERSHIP STRIP -->
+      <div class="achievements-strip" id="achievements">
+        <a href="https://leetcode.com/u/Saiabburi7/" target="_blank" rel="noopener noreferrer" class="achievement-block achievement-purple" aria-label="LeetCode Knight Profile">
+          <div class="achievement-kicker">COMPETITIVE PROGRAMMING — LEETCODE KNIGHT ↗</div>
+          <p class="achievement-text">
+            LeetCode Knight (Peak 1995, 2× Top-1000 finishes) &amp; 1400+ DSA problems solved across LeetCode/GFG (CodeChef max 1450).
+          </p>
+        </a>
+
+        <a href="https://www.geeksforgeeks.org/profile/saipraveenabburi" target="_blank" rel="noopener noreferrer" class="achievement-block achievement-pink" aria-label="GeeksforGeeks Profile & Leadership">
+          <div class="achievement-kicker">DSA (GFG) &amp; LEADERSHIP ↗</div>
+          <p class="achievement-text">
+            1400+ DSA Problems (LeetCode &amp; GeeksforGeeks) | Web Development Lead at Nexaa (5+ tech events) &amp; Open-Source Contributor / Campus Ambassador at GirlScript Summer of Code.
+          </p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- NEO-BRUTALIST FOOTER & CONTACT -->
+  <footer class="site-footer" id="contact">
+    <div class="contact-split">
+      <div class="contact-left">
+        <h2 class="section-heading">LET'S BUILD TOGETHER</h2>
+        <p class="contact-subtitle">Guntur, Andhra Pradesh • Open for Full-Time &amp; Internship Roles</p>
+        <div class="contact-buttons-grid">
+          <button type="button" class="btn btn-lime btn-sm copy-email-btn" id="copyEmailBtn" data-email="saipraveenabburi7@gmail.com">
+            EMAIL: saipraveenabburi7@gmail.com (COPY)
+          </button>
+          <a href="tel:+917207062315" class="btn btn-white btn-sm">CALL: +91 7207062315</a>
+          <a href="https://wa.me/917207062315" target="_blank" rel="noopener noreferrer" class="btn btn-white btn-sm">WHATSAPP ↗</a>
+          <a href="https://www.linkedin.com/in/abburi-sai-praveen-4b9975297/" target="_blank" rel="noopener noreferrer" class="btn btn-white btn-sm">LINKEDIN ↗</a>
+          <a href="https://github.com/saii-Abburi" target="_blank" rel="noopener noreferrer" class="btn btn-white btn-sm">GITHUB ↗</a>
+        </div>
+      </div>
+
+      <div class="contact-right">
+        <h3 class="matrix-title">SEND A MESSAGE</h3>
+        <form class="contact-form" id="contactForm">
+          <input type="text" id="contactName" class="neo-input" placeholder="Your Name" required aria-label="Your Name" />
+          <input type="email" id="contactEmail" class="neo-input" placeholder="Your Email" required aria-label="Your Email" />
+          <textarea id="contactMessage" class="neo-input neo-textarea" rows="3" placeholder="Your Message" required aria-label="Your Message"></textarea>
+          <button type="submit" class="btn btn-lime">SEND MESSAGE -&gt;</button>
+        </form>
+        <div class="contact-toast" id="contactToast" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <div class="footer-marquee" aria-hidden="true">
+      <div class="footer-marquee-track">
+        <span>AVAILABLE FOR SWE &amp; AI/ML ROLES ✦ FULL-STACK SYSTEMS ✦ 1995 LEETCODE KNIGHT ✦ REST APIS &amp; CLOUD ✦ LET'S BUILD SOMETHING BOLD ✦&nbsp;</span>
+        <span>AVAILABLE FOR SWE &amp; AI/ML ROLES ✦ FULL-STACK SYSTEMS ✦ 1995 LEETCODE KNIGHT ✦ REST APIS &amp; CLOUD ✦ LET'S BUILD SOMETHING BOLD ✦&nbsp;</span>
+      </div>
+    </div>
+
+    <div class="footer-bento">
+      <!-- Column 1: Brand & Quick Status -->
+      <div class="footer-col footer-col--grid">
+        <div class="footer-brand">&lt;/&gt; SAI.DEV</div>
+        <p class="footer-tagline">
+          Engineering scalable backend workflows, AI-powered platforms, and crisp web experiences.
+        </p>
+        <div class="footer-meta-row">
+          <span class="footer-loc-badge">📍 Guntur, India — IST</span>
+          <a href="#" class="btn btn-lime btn-sm" aria-label="Back to top">↑ BACK TO TOP</a>
+        </div>
+      </div>
+
+      <!-- Column 2: Navigation & Live Apps -->
+      <div class="footer-col footer-col--pink">
+        <div class="footer-links-split">
+          <div class="footer-link-group">
+            <div class="footer-group-title">SECTIONS</div>
+            <a href="#about" class="footer-link">About</a>
+            <a href="#dsa" class="footer-link">DSA Stats</a>
+            <a href="#skills" class="footer-link">Skills</a>
+            <a href="#projects" class="footer-link">Projects</a>
+            <a href="#experience" class="footer-link">Experience</a>
+          </div>
+          <div class="footer-link-group">
+            <div class="footer-group-title">LIVE DEPLOYMENTS</div>
+            <a href="https://hospital-automation-git-master-saiabburis-projects.vercel.app/" target="_blank" rel="noopener noreferrer" class="footer-link">HospitalFlow ↗</a>
+            <a href="https://quick-kart-phi.vercel.app/" target="_blank" rel="noopener noreferrer" class="footer-link">QuickKart ↗</a>
+            <a href="https://e-guide-4e170.web.app/" target="_blank" rel="noopener noreferrer" class="footer-link">EGuide ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Column 3: Direct Connect -->
+      <div class="footer-col footer-col--purple">
+        <div class="footer-cta-heading">GOT A PROJECT OR ROLE?</div>
+        <button type="button" class="btn btn-lime btn-sm footer-email-pill" id="footerCopyEmailBtn" data-email="saipraveenabburi7@gmail.com">
+          saipraveenabburi7@gmail.com (COPY)
+        </button>
+        <div class="footer-social-row">
+          <a href="https://github.com/saii-Abburi" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub">GH</a>
+          <a href="https://www.linkedin.com/in/abburi-sai-praveen-4b9975297/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">IN</a>
+          <a href="https://leetcode.com/u/Saiabburi7/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LeetCode">LC</a>
+          <a href="https://www.geeksforgeeks.org/profile/saipraveenabburi" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GeeksforGeeks">GFG</a>
+          <a href="https://wa.me/917207062315" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="WhatsApp">WA</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bar">
+      <span>© 2026 ABBURI SAI PRAVEEN • BUILT WITH RAW HTML, CSS &amp; JS</span>
+      <span class="footer-tip">💡 TIP: LEFT-CLICK COMPANION FOR MOVES • RIGHT-CLICK TO SWITCH</span>
+    </div>
+  </footer>
+
+  <!-- CREDENTIAL VERIFICATION MODAL -->
+  <div class="resume-modal" id="verifyModal" role="dialog" aria-modal="true" aria-labelledby="verifyModalTitle">
+    <div class="resume-modal-card">
+      <div class="resume-modal-header">
+        <h2 class="section-heading" id="verifyModalTitle">CREDENTIAL DETAILS</h2>
+        <button class="btn btn-white btn-sm" id="closeVerifyModal" aria-label="Close verification modal">✕</button>
+      </div>
+      <p id="verifyModalDesc"></p>
+      <div class="project-tags" id="verifyModalSkills"></div>
+      <div class="resume-modal-actions">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-lime btn-sm" id="verifyModalLink">VERIFY / OPEN ↗</a>
+        <button class="btn btn-white btn-sm" id="dismissVerifyBtn">CLOSE</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESUME PREVIEW MODAL -->
+  <div class="resume-modal" id="resumeModal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle">
+    <div class="resume-modal-card">
+      <div class="resume-modal-header">
+        <h2 class="section-heading" id="resumeModalTitle">RESUME — SAI PRAVEEN</h2>
+        <button class="btn btn-white btn-sm" id="closeResumeModal" aria-label="Close resume modal">✕</button>
+      </div>
+      <p><strong>Abburi Sai Praveen</strong> — B.Tech CSE (AI &amp; ML), 9.24 CGPA</p>
+      <p>Full Stack &amp; AI/ML Developer | LeetCode Knight (1995, 1400+ DSA solved) | AWS Academy Graduate</p>
+      <p>Experience: CaterworldAI (Full Stack Intern), SUN NGO (Frontend Intern)</p>
+      <div class="resume-modal-actions">
+        <button class="btn btn-lime btn-sm" id="printResumeBtn">PRINT / SAVE PDF ↓</button>
+        <button class="btn btn-white btn-sm" id="dismissResumeBtn">CLOSE</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="characters.js"></script>
+</body>
+</html>
